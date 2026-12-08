@@ -12,7 +12,7 @@
 // G1ARM5 or G1ARM7
 #define G1ARM5 5
 #define G1ARM7 7
-#define ARM_TYPE G1ARM5
+#define ARM_TYPE G1ARM7  // this G1 is 29-DoF (wrist motors 20,21,27,28 present)
 
 using namespace std::chrono_literals;
 using LowCmd = unitree_hg::msg::LowCmd;

@@ -7,7 +7,7 @@
 
 constexpr bool INFO_FOOT_STATE = true;
 // Set 1 to info foot states (foot position and velocity in body frame)
-constexpr bool HIGH_FREQ = false;
+constexpr bool HIGH_FREQ = true;
 // Set 1 to subscribe to low states with high frequencies (500Hz)
 
 class MotionStateSuber : public rclcpp::Node {
